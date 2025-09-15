@@ -1,0 +1,28 @@
+# Ren'py cache files
+/cache/*
+!/cache/empty.txt
+
+# Ren'py compiled script files
+*.rpyc
+*.rpyb
+
+# Ren'py save files
+/saves/*
+!/saves/empty.txt
+
+# Other generated files
+*.pyo
+*.pyc
+__pycache__/
+traceback.txt
+errors.txt
+log.txt
+*.bak
+*.new
+*.orig
+*.rej
+*~
+*.swp
+
+# IDE settings
+/.vscode/
